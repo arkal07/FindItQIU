@@ -96,7 +96,10 @@ class AddEditItemActivity : AppCompatActivity() {
             .getCurrentLocation(Priority.PRIORITY_HIGH_ACCURACY, null)
             .addOnSuccessListener { loc ->
                 if (loc != null) { lat = loc.latitude; lng = loc.longitude; showLocation() }
-                else b.locationText.text = "Could not get location. Turn on GPS and try again."
+                else LocationServices.getFusedLocationProviderClient(this).lastLocation.addOnSuccessListener { last ->
+                    if (last != null) { lat = last.latitude; lng = last.longitude; showLocation() }
+                    else b.locationText.text = "Could not get location. Turn on Location and try again."
+                }
             }
             .addOnFailureListener { b.locationText.text = "Location error: ${it.localizedMessage}" }
     }
