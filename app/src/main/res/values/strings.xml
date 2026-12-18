@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FindIt QIU</string>
+    <string name="tagline">Campus lost &amp; found, made simple</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_profile">Profile</string>
+    <string name="channel_name">Item alerts</string>
+</resources>
