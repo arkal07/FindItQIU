@@ -58,8 +58,8 @@ dependencies {
     implementation("com.google.firebase:firebase-auth")
     implementation("com.google.firebase:firebase-firestore")
 
-    // Google Maps, GPS and QR code scanner
-    implementation("com.google.android.gms:play-services-maps:19.0.0")
+    // Map (OpenStreetMap, no API key), GPS and QR code scanner
+    implementation("org.osmdroid:osmdroid-android:6.1.18")
     implementation("com.google.android.gms:play-services-location:21.3.0")
     implementation("com.google.android.gms:play-services-code-scanner:16.1.0")
 
