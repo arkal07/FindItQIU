@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/mapHolder"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="12dp" android:background="@drawable/bg_card" android:elevation="3dp"
+        android:paddingHorizontal="14dp" android:paddingVertical="6dp" android:text="Red = lost   Green = found" android:textColor="@color/text" />
+</FrameLayout>

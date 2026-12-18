@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/bg">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" android:background="@color/primary" app:titleTextColor="@color/white"
+        app:navigationIcon="?attr/homeAsUpIndicator" app:navigationIconTint="@color/white" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/typeGroup"
+                android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true" app:checkedButton="@+id/btnLost">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnLost" style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="I lost something" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnFound" style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="I found something" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+            <ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="200dp" android:layout_marginTop="16dp"
+                android:background="@drawable/bg_photo" android:scaleType="centerInside" android:src="@drawable/ic_camera"
+                android:contentDescription="Item photo" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/photoBtn" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:text="Take photo" app:icon="@drawable/ic_camera" />
+            <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Title (e.g. Black Samsung phone)">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/title"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Category">
+                <AutoCompleteTextView android:id="@+id/category" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Description">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/description"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="3" android:gravity="top" android:inputType="textMultiLine|textCapSentences" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Place (e.g. Library, 2nd floor)">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/place"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/locationBtn" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:text="Use my current location (GPS)" app:icon="@drawable/ic_place" />
+            <TextView android:id="@+id/locationText" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:text="No location yet" android:textColor="@color/muted" />
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/saveBtn" android:layout_width="match_parent"
+        android:layout_height="60dp" android:layout_margin="16dp" android:text="Save" />
+</LinearLayout>
